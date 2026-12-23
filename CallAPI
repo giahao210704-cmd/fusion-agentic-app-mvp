@@ -1,0 +1,8 @@
+{
+  "po_number": "PO-1001",
+  "supplier_name": "Oracle Supplier Demo",
+  "status": "APPROVED",
+  "currency_code": "USD",
+  "order_date": "2026-01-15",
+  "total_amount": 12500
+}
