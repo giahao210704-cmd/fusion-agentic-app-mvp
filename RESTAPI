@@ -1,0 +1,3 @@
+curl -i \
+  -u "$ORDS_USER:$ORDS_PASSWORD" \
+  "https://YOUR_ORDS_HOST/ords/fusion-agent/po/PO-1001"
