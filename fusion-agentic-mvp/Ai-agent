@@ -1,0 +1,4 @@
+mkdir -p ~/projects/oracle-agent-studio
+cp ~/Downloads/Oracle-Agentic-Application-Builder.html ~/projects/oracle-agent-studio/index.html
+cd ~/projects/oracle-agent-studio
+ls -la
