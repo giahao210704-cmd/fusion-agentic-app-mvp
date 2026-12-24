@@ -1,0 +1,9 @@
+git init -b main
+cat << 'EOF' > .gitignore
+.DS_Store
+*.log
+.env
+.env.*
+node_modules/
+dist/
+EOF
