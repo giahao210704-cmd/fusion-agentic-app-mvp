@@ -1,0 +1,6 @@
+git add .
+git commit -m "chore: initial Oracle AI Agent Studio prototype"
+git remote add github git@github.com:<GITHUB_USER>/oracle-agent-studio.git
+git remote add gitlab git@gitlab.com:<GITLAB_USER>/oracle-agent-studio.git
+git push -u github main
+git push -u gitlab main
